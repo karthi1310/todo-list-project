@@ -1,6 +1,15 @@
-git init
-git add .
-git commit -m "Upload complete project"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/todo-list-project.git
-git push -u origin main
+# ✅ To-Do List Project
+A simple and clean To-Do List app built with HTML, CSS, and JavaScript.
+
+## 🚀 Features
+- Add new tasks
+- Mark tasks as completed
+- Delete tasks
+- Clear all completed tasks
+- Live task counter
+
+## 🛠️ Tech Used
+- HTML, CSS, JavaScript
+
+## ▶️ How to Run
+Open `index.html` in browser
